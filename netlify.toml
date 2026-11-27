@@ -1,0 +1,3 @@
+# Configuration Netlify : le site est le dossier "public", la fonction est dans netlify/functions
+[build]
+  publish = "public"
